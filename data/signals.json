@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17T07:04:10.383595+00:00",
+ "generated_at_utc": "2026-12-17T14:13:44.877682+00:00",
  "watchlist_count": 17,
  "alert_count": 0,
  "alerts": {},
@@ -30,7 +30,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -60,7 +60,7 @@
     "changed": true
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -90,7 +90,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -120,7 +120,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -150,7 +150,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -180,7 +180,7 @@
     "changed": true
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -210,7 +210,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -240,7 +240,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -270,7 +270,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -280,19 +280,19 @@
   },
   {
    "sym": "SGDHKD=X",
-   "price": 6.0042,
-   "chg_pct": -0.35,
-   "rsi_1h": 35.7,
-   "rsi_1h_prev": 37.4,
-   "rsi_1d": 23.8,
+   "price": 6.0103,
+   "chg_pct": -0.24,
+   "rsi_1h": 49.8,
+   "rsi_1h_prev": 51.6,
+   "rsi_1d": 25.0,
    "vol_x": null,
    "range_x": 0.0,
    "support": null,
    "resistance": 6.0616,
    "dist_sup_pct": null,
-   "dist_res_pct": 0.96,
+   "dist_res_pct": 0.85,
    "prev_dist_sup_pct": null,
-   "prev_dist_res_pct": 0.94,
+   "prev_dist_res_pct": 0.84,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -304,25 +304,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.1,
-   "last_bar_utc": "2026-12-17T07:00:46+00:00",
+   "stale_hours": 0.0,
+   "last_bar_utc": "2026-12-17T14:10:45+00:00",
    "signals": []
   },
   {
    "sym": "SGDUSD=X",
-   "price": 0.7668,
-   "chg_pct": -0.31,
-   "rsi_1h": 40.2,
-   "rsi_1h_prev": 40.2,
-   "rsi_1d": 25.8,
+   "price": 0.7675,
+   "chg_pct": -0.22,
+   "rsi_1h": 50.3,
+   "rsi_1h_prev": 49.9,
+   "rsi_1d": 26.9,
    "vol_x": null,
    "range_x": 0.0,
    "support": null,
    "resistance": 0.7745,
    "dist_sup_pct": null,
-   "dist_res_pct": 1.01,
+   "dist_res_pct": 0.92,
    "prev_dist_sup_pct": null,
-   "prev_dist_res_pct": 1.01,
+   "prev_dist_res_pct": 0.92,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -335,27 +335,27 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T07:04:01+00:00",
+   "last_bar_utc": "2026-12-17T14:13:36+00:00",
    "signals": []
   },
   {
    "sym": "BTC-USD",
-   "price": 45022.28,
-   "chg_pct": 1.78,
-   "rsi_1h": 60.3,
-   "rsi_1h_prev": 60.6,
-   "rsi_1d": 30.3,
-   "vol_x": 0.07,
-   "range_x": 0.07,
+   "price": 45341.45,
+   "chg_pct": 3.08,
+   "rsi_1h": 59.3,
+   "rsi_1h_prev": 59.5,
+   "rsi_1d": 32.0,
+   "vol_x": 0.43,
+   "range_x": 0.45,
    "support": 40863.9297,
    "resistance": 51023.4492,
-   "dist_sup_pct": 10.18,
-   "dist_res_pct": 13.33,
-   "prev_dist_sup_pct": 10.21,
-   "prev_dist_res_pct": 13.3,
+   "dist_sup_pct": 10.96,
+   "dist_res_pct": 12.53,
+   "prev_dist_sup_pct": 10.98,
+   "prev_dist_res_pct": 12.51,
    "ma_1h": {
-    "now": "-",
-    "prev": "-",
+    "now": "+",
+    "prev": "+",
     "changed": false
    },
    "ma_1d": {
@@ -365,27 +365,27 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T07:04:00+00:00",
+   "last_bar_utc": "2026-12-17T14:13:34+00:00",
    "signals": []
   },
   {
    "sym": "ETH-USD",
-   "price": 1403.58,
-   "chg_pct": 1.74,
-   "rsi_1h": 63.8,
-   "rsi_1h_prev": 64.4,
-   "rsi_1d": 33.8,
-   "vol_x": 0.0,
-   "range_x": 0.12,
+   "price": 1445.08,
+   "chg_pct": 6.35,
+   "rsi_1h": 75.1,
+   "rsi_1h_prev": 75.6,
+   "rsi_1d": 39.7,
+   "vol_x": 1.13,
+   "range_x": 0.42,
    "support": 1245.5219,
    "resistance": 1539.8951,
-   "dist_sup_pct": 12.69,
-   "dist_res_pct": 9.71,
-   "prev_dist_sup_pct": 12.75,
-   "prev_dist_res_pct": 9.65,
+   "dist_sup_pct": 16.02,
+   "dist_res_pct": 6.56,
+   "prev_dist_sup_pct": 16.07,
+   "prev_dist_res_pct": 6.52,
    "ma_1h": {
-    "now": "-",
-    "prev": "-",
+    "now": "+",
+    "prev": "+",
     "changed": false
    },
    "ma_1d": {
@@ -395,27 +395,27 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T07:03:57+00:00",
+   "last_bar_utc": "2026-12-17T14:13:35+00:00",
    "signals": []
   },
   {
    "sym": "SOL-USD",
-   "price": 55.86,
-   "chg_pct": 1.81,
-   "rsi_1h": 62.3,
-   "rsi_1h_prev": 62.3,
-   "rsi_1d": 31.6,
-   "vol_x": 0.0,
-   "range_x": 0.15,
+   "price": 56.81,
+   "chg_pct": 4.9,
+   "rsi_1h": 67.5,
+   "rsi_1h_prev": 67.9,
+   "rsi_1d": 35.3,
+   "vol_x": 0.74,
+   "range_x": 0.45,
    "support": 53.3275,
    "resistance": 63.2027,
-   "dist_sup_pct": 4.75,
-   "dist_res_pct": 13.14,
-   "prev_dist_sup_pct": 4.75,
-   "prev_dist_res_pct": 13.14,
+   "dist_sup_pct": 6.53,
+   "dist_res_pct": 11.25,
+   "prev_dist_sup_pct": 6.57,
+   "prev_dist_res_pct": 11.21,
    "ma_1h": {
-    "now": "-",
-    "prev": "-",
+    "now": "+",
+    "prev": "+",
     "changed": false
    },
    "ma_1d": {
@@ -425,7 +425,7 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T07:04:02+00:00",
+   "last_bar_utc": "2026-12-17T14:13:35+00:00",
    "signals": []
   },
   {
@@ -454,7 +454,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   },
@@ -484,7 +484,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 10.1,
+   "stale_hours": 17.2,
    "last_bar_utc": "2026-12-16T21:00:00+00:00",
    "signals": []
   }
