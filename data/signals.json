@@ -1,57 +1,31 @@
 {
- "generated_at_utc": "2026-12-17T19:39:43.026850+00:00",
+ "generated_at_utc": "2026-12-17T23:30:45.773901+00:00",
  "watchlist_count": 17,
- "alert_count": 12,
+ "alert_count": 2,
  "alerts": {
-  "NVDA": [
-   "⚡異常活動 (日內 11.53%)"
-  ],
-  "ASTS": [
-   "⚡異常活動 (日內 11.29%)"
-  ],
-  "GOOG": [
-   "⚡異常活動 (日內 5.22%)"
-  ],
-  "ANET": [
-   "⚡異常活動 (日內 6.48%)"
-  ],
-  "MRVL": [
-   "⚡異常活動 (日內 9.41%)"
-  ],
-  "TXN": [
-   "1h 均線排列轉變 -→+",
-   "⚡異常活動 (日內 5.23%)"
-  ],
-  "TEM": [
-   "⚡異常活動 (日內 11.62%)"
-  ],
   "BTC-USD": [
-   "成交量異常放大 4.83x"
+   "跌破結構低點 45070.4609"
   ],
-  "ETH-USD": [
-   "成交量異常放大 3.34x",
-   "⚡異常活動 (日內 9.32%)"
-  ],
-  "^NDX": [
-   "1h 均線排列轉變 -→+"
+  "SOL-USD": [
+   "跌破結構低點 56.51"
   ]
  },
  "symbols": [
   {
    "sym": "NVDA",
-   "price": 137.5,
-   "chg_pct": 11.53,
-   "rsi_1h": 73.7,
+   "price": 137.77,
+   "chg_pct": 11.75,
+   "rsi_1h": 73.1,
    "rsi_1h_prev": 73.8,
-   "rsi_1d": 43.7,
-   "vol_x": 0.04,
-   "range_x": 0.17,
+   "rsi_1d": 43.8,
+   "vol_x": 0.23,
+   "range_x": 0.47,
    "support": 124.5,
    "resistance": 159.98,
-   "dist_sup_pct": 10.44,
-   "dist_res_pct": 16.35,
-   "prev_dist_sup_pct": 10.47,
-   "prev_dist_res_pct": 16.32,
+   "dist_sup_pct": 10.66,
+   "dist_res_pct": 16.12,
+   "prev_dist_sup_pct": 10.8,
+   "prev_dist_res_pct": 15.97,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -63,27 +37,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:16+00:00",
-   "signals": [
-    "⚡異常活動 (日內 11.53%)"
-   ]
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
+   "signals": []
   },
   {
    "sym": "TSLA",
-   "price": 372.85,
-   "chg_pct": 2.56,
-   "rsi_1h": 57.2,
-   "rsi_1h_prev": 57.2,
-   "rsi_1d": 48.2,
-   "vol_x": 0.07,
-   "range_x": 0.11,
+   "price": 376.03,
+   "chg_pct": 3.43,
+   "rsi_1h": 60.3,
+   "rsi_1h_prev": 60.4,
+   "rsi_1d": 49.4,
+   "vol_x": 0.34,
+   "range_x": 0.29,
    "support": 368.6,
    "resistance": 384.04,
-   "dist_sup_pct": 1.15,
-   "dist_res_pct": 3.0,
-   "prev_dist_sup_pct": 1.15,
-   "prev_dist_res_pct": 3.0,
+   "dist_sup_pct": 2.02,
+   "dist_res_pct": 2.13,
+   "prev_dist_sup_pct": 2.03,
+   "prev_dist_res_pct": 2.11,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -95,25 +67,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:18+00:00",
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
    "signals": []
   },
   {
    "sym": "RKLB",
-   "price": 55.43,
-   "chg_pct": 3.05,
-   "rsi_1h": 49.5,
-   "rsi_1h_prev": 49.8,
-   "rsi_1d": 49.3,
-   "vol_x": 0.05,
-   "range_x": 0.1,
+   "price": 56.75,
+   "chg_pct": 5.5,
+   "rsi_1h": 54.8,
+   "rsi_1h_prev": 54.8,
+   "rsi_1d": 51.3,
+   "vol_x": 0.65,
+   "range_x": 0.44,
    "support": 52.911,
    "resistance": 61.13,
-   "dist_sup_pct": 4.76,
-   "dist_res_pct": 10.28,
-   "prev_dist_sup_pct": 4.86,
-   "prev_dist_res_pct": 10.18,
+   "dist_sup_pct": 7.26,
+   "dist_res_pct": 7.72,
+   "prev_dist_sup_pct": 7.26,
+   "prev_dist_res_pct": 7.72,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -125,25 +97,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:20+00:00",
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
    "signals": []
   },
   {
    "sym": "ASTS",
-   "price": 25.62,
-   "chg_pct": 11.29,
-   "rsi_1h": 64.7,
-   "rsi_1h_prev": 64.7,
-   "rsi_1d": 41.9,
-   "vol_x": 0.06,
-   "range_x": 0.16,
+   "price": 25.96,
+   "chg_pct": 12.77,
+   "rsi_1h": 67.0,
+   "rsi_1h_prev": 66.9,
+   "rsi_1d": 42.9,
+   "vol_x": 0.96,
+   "range_x": 0.62,
    "support": 22.5,
    "resistance": 31.355,
-   "dist_sup_pct": 13.87,
-   "dist_res_pct": 22.38,
-   "prev_dist_sup_pct": 13.87,
-   "prev_dist_res_pct": 22.38,
+   "dist_sup_pct": 15.38,
+   "dist_res_pct": 20.78,
+   "prev_dist_sup_pct": 15.33,
+   "prev_dist_res_pct": 20.83,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -155,27 +127,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:20+00:00",
-   "signals": [
-    "⚡異常活動 (日內 11.29%)"
-   ]
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
+   "signals": []
   },
   {
    "sym": "GOOG",
-   "price": 275.63,
-   "chg_pct": 5.22,
-   "rsi_1h": 72.3,
-   "rsi_1h_prev": 72.2,
-   "rsi_1d": 47.0,
-   "vol_x": 0.11,
-   "range_x": 0.25,
+   "price": 275.29,
+   "chg_pct": 5.09,
+   "rsi_1h": 70.4,
+   "rsi_1h_prev": 70.7,
+   "rsi_1d": 46.8,
+   "vol_x": 1.18,
+   "range_x": 0.53,
    "support": 272.0,
    "resistance": 292.21,
-   "dist_sup_pct": 1.33,
-   "dist_res_pct": 6.02,
-   "prev_dist_sup_pct": 1.32,
-   "prev_dist_res_pct": 6.03,
+   "dist_sup_pct": 1.21,
+   "dist_res_pct": 6.15,
+   "prev_dist_sup_pct": 1.24,
+   "prev_dist_res_pct": 6.12,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -187,27 +157,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:22+00:00",
-   "signals": [
-    "⚡異常活動 (日內 5.22%)"
-   ]
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
+   "signals": []
   },
   {
    "sym": "ANET",
-   "price": 217.34,
-   "chg_pct": 6.48,
-   "rsi_1h": 78.6,
-   "rsi_1h_prev": 78.9,
-   "rsi_1d": 65.0,
-   "vol_x": 0.14,
-   "range_x": 0.12,
+   "price": 219.67,
+   "chg_pct": 7.62,
+   "rsi_1h": 80.4,
+   "rsi_1h_prev": 80.6,
+   "rsi_1d": 65.9,
+   "vol_x": 1.79,
+   "range_x": 0.52,
    "support": 200.771,
-   "resistance": 217.41,
-   "dist_sup_pct": 8.25,
-   "dist_res_pct": 0.03,
-   "prev_dist_sup_pct": 8.29,
-   "prev_dist_res_pct": -0.01,
+   "resistance": null,
+   "dist_sup_pct": 9.41,
+   "dist_res_pct": null,
+   "prev_dist_sup_pct": 9.43,
+   "prev_dist_res_pct": null,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -219,27 +187,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:20+00:00",
-   "signals": [
-    "⚡異常活動 (日內 6.48%)"
-   ]
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
+   "signals": []
   },
   {
    "sym": "MRVL",
-   "price": 174.131,
-   "chg_pct": 9.41,
-   "rsi_1h": 73.8,
-   "rsi_1h_prev": 73.9,
-   "rsi_1d": 57.7,
-   "vol_x": 0.14,
-   "range_x": 0.18,
+   "price": 176.685,
+   "chg_pct": 11.02,
+   "rsi_1h": 75.8,
+   "rsi_1h_prev": 76.0,
+   "rsi_1d": 58.6,
+   "vol_x": 1.63,
+   "range_x": 0.8,
    "support": 162.9,
-   "resistance": 174.53,
-   "dist_sup_pct": 6.89,
-   "dist_res_pct": 0.23,
-   "prev_dist_sup_pct": 6.91,
-   "prev_dist_res_pct": 0.21,
+   "resistance": 214.92,
+   "dist_sup_pct": 8.46,
+   "dist_res_pct": 21.64,
+   "prev_dist_sup_pct": 8.51,
+   "prev_dist_res_pct": 21.59,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -251,60 +217,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:25+00:00",
-   "signals": [
-    "⚡異常活動 (日內 9.41%)"
-   ]
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
+   "signals": []
   },
   {
    "sym": "TXN",
-   "price": 287.55,
-   "chg_pct": 5.23,
-   "rsi_1h": 69.3,
-   "rsi_1h_prev": 69.2,
-   "rsi_1d": 52.6,
-   "vol_x": 0.15,
-   "range_x": 0.2,
-   "support": 285.39,
-   "resistance": 289.62,
-   "dist_sup_pct": 0.76,
-   "dist_res_pct": 0.72,
-   "prev_dist_sup_pct": 0.72,
-   "prev_dist_res_pct": 0.75,
-   "ma_1h": {
-    "now": "+",
-    "prev": "-",
-    "changed": true
-   },
-   "ma_1d": {
-    "now": "-+",
-    "prev": "-+",
-    "changed": false
-   },
-   "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:25+00:00",
-   "signals": [
-    "1h 均線排列轉變 -→+",
-    "⚡異常活動 (日內 5.23%)"
-   ]
-  },
-  {
-   "sym": "TEM",
-   "price": 65.155,
-   "chg_pct": 11.62,
-   "rsi_1h": 73.7,
-   "rsi_1h_prev": 74.0,
-   "rsi_1d": 54.7,
-   "vol_x": 0.08,
-   "range_x": 0.14,
-   "support": 65.07,
-   "resistance": 67.0,
-   "dist_sup_pct": 0.13,
-   "dist_res_pct": 2.83,
-   "prev_dist_sup_pct": 0.2,
-   "prev_dist_res_pct": 2.76,
+   "price": 290.88,
+   "chg_pct": 6.45,
+   "rsi_1h": 72.3,
+   "rsi_1h_prev": 72.8,
+   "rsi_1d": 53.6,
+   "vol_x": 2.8,
+   "range_x": 0.83,
+   "support": 289.93,
+   "resistance": 297.59,
+   "dist_sup_pct": 0.33,
+   "dist_res_pct": 2.31,
+   "prev_dist_sup_pct": 0.41,
+   "prev_dist_res_pct": 2.23,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -316,11 +247,39 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:28+00:00",
-   "signals": [
-    "⚡異常活動 (日內 11.62%)"
-   ]
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
+   "signals": []
+  },
+  {
+   "sym": "TEM",
+   "price": 65.79,
+   "chg_pct": 12.71,
+   "rsi_1h": 74.1,
+   "rsi_1h_prev": 74.1,
+   "rsi_1d": 55.5,
+   "vol_x": 1.89,
+   "range_x": 0.59,
+   "support": 65.07,
+   "resistance": 67.0,
+   "dist_sup_pct": 1.11,
+   "dist_res_pct": 1.84,
+   "prev_dist_sup_pct": 1.11,
+   "prev_dist_res_pct": 1.84,
+   "ma_1h": {
+    "now": "+",
+    "prev": "+",
+    "changed": false
+   },
+   "ma_1d": {
+    "now": "-+",
+    "prev": "-+",
+    "changed": false
+   },
+   "struct_break": null,
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
+   "signals": []
   },
   {
    "sym": "PSNL",
@@ -328,22 +287,22 @@
   },
   {
    "sym": "SGDHKD=X",
-   "price": 6.017,
-   "chg_pct": -0.13,
-   "rsi_1h": 61.2,
-   "rsi_1h_prev": 61.4,
-   "rsi_1d": 26.6,
+   "price": 6.0194,
+   "chg_pct": -0.09,
+   "rsi_1h": 63.8,
+   "rsi_1h_prev": 62.9,
+   "rsi_1d": 27.2,
    "vol_x": null,
    "range_x": 0.0,
    "support": null,
    "resistance": 6.0616,
    "dist_sup_pct": null,
-   "dist_res_pct": 0.74,
+   "dist_res_pct": 0.7,
    "prev_dist_sup_pct": null,
-   "prev_dist_res_pct": 0.74,
+   "prev_dist_res_pct": 0.71,
    "ma_1h": {
-    "now": "-",
-    "prev": "-",
+    "now": "+",
+    "prev": "+",
     "changed": false
    },
    "ma_1d": {
@@ -353,27 +312,27 @@
    },
    "struct_break": null,
    "stale_hours": 0.1,
-   "last_bar_utc": "2026-12-17T19:35:42+00:00",
+   "last_bar_utc": "2026-12-17T23:25:41+00:00",
    "signals": []
   },
   {
    "sym": "SGDUSD=X",
-   "price": 0.7684,
-   "chg_pct": -0.1,
-   "rsi_1h": 60.6,
-   "rsi_1h_prev": 60.6,
-   "rsi_1d": 28.6,
+   "price": 0.7686,
+   "chg_pct": -0.07,
+   "rsi_1h": 58.8,
+   "rsi_1h_prev": 58.8,
+   "rsi_1d": 29.1,
    "vol_x": null,
    "range_x": 0.0,
    "support": null,
    "resistance": 0.7745,
    "dist_sup_pct": null,
-   "dist_res_pct": 0.8,
+   "dist_res_pct": 0.77,
    "prev_dist_sup_pct": null,
-   "prev_dist_res_pct": 0.8,
+   "prev_dist_res_pct": 0.77,
    "ma_1h": {
-    "now": "-",
-    "prev": "-",
+    "now": "+",
+    "prev": "+",
     "changed": false
    },
    "ma_1d": {
@@ -383,24 +342,24 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:32+00:00",
+   "last_bar_utc": "2026-12-17T23:30:37+00:00",
    "signals": []
   },
   {
    "sym": "BTC-USD",
-   "price": 45878.74,
-   "chg_pct": 4.3,
-   "rsi_1h": 60.4,
-   "rsi_1h_prev": 61.0,
-   "rsi_1d": 33.7,
-   "vol_x": 4.83,
-   "range_x": 0.76,
+   "price": 45067.19,
+   "chg_pct": 2.45,
+   "rsi_1h": 46.7,
+   "rsi_1h_prev": 48.1,
+   "rsi_1d": 31.1,
+   "vol_x": 1.94,
+   "range_x": 0.98,
    "support": 40863.9297,
    "resistance": 51023.4492,
-   "dist_sup_pct": 12.27,
-   "dist_res_pct": 11.21,
-   "prev_dist_sup_pct": 12.35,
-   "prev_dist_res_pct": 11.13,
+   "dist_sup_pct": 10.29,
+   "dist_res_pct": 13.22,
+   "prev_dist_sup_pct": 10.54,
+   "prev_dist_res_pct": 12.95,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -411,28 +370,31 @@
     "prev": "--",
     "changed": false
    },
-   "struct_break": null,
+   "struct_break": {
+    "level": 45070.4609,
+    "bars_ago": 0
+   },
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:30+00:00",
+   "last_bar_utc": "2026-12-17T23:30:38+00:00",
    "signals": [
-    "成交量異常放大 4.83x"
+    "跌破結構低點 45070.4609"
    ]
   },
   {
    "sym": "ETH-USD",
-   "price": 1485.54,
-   "chg_pct": 9.32,
-   "rsi_1h": 75.0,
-   "rsi_1h_prev": 75.8,
-   "rsi_1d": 43.5,
-   "vol_x": 3.34,
-   "range_x": 0.51,
+   "price": 1447.48,
+   "chg_pct": 6.52,
+   "rsi_1h": 53.5,
+   "rsi_1h_prev": 55.2,
+   "rsi_1d": 40.0,
+   "vol_x": 1.62,
+   "range_x": 1.09,
    "support": 1245.5219,
    "resistance": 1539.8951,
-   "dist_sup_pct": 19.27,
-   "dist_res_pct": 3.66,
-   "prev_dist_sup_pct": 19.37,
-   "prev_dist_res_pct": 3.57,
+   "dist_sup_pct": 16.21,
+   "dist_res_pct": 6.38,
+   "prev_dist_sup_pct": 16.52,
+   "prev_dist_res_pct": 6.1,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -445,57 +407,59 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:33+00:00",
-   "signals": [
-    "成交量異常放大 3.34x",
-    "⚡異常活動 (日內 9.32%)"
-   ]
-  },
-  {
-   "sym": "SOL-USD",
-   "price": 57.65,
-   "chg_pct": 6.46,
-   "rsi_1h": 64.3,
-   "rsi_1h_prev": 64.7,
-   "rsi_1d": 37.3,
-   "vol_x": 2.06,
-   "range_x": 0.62,
-   "support": 53.3275,
-   "resistance": 63.2027,
-   "dist_sup_pct": 8.11,
-   "dist_res_pct": 9.63,
-   "prev_dist_sup_pct": 8.16,
-   "prev_dist_res_pct": 9.57,
-   "ma_1h": {
-    "now": "+",
-    "prev": "+",
-    "changed": false
-   },
-   "ma_1d": {
-    "now": "--",
-    "prev": "--",
-    "changed": false
-   },
-   "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:35+00:00",
+   "last_bar_utc": "2026-12-17T23:30:34+00:00",
    "signals": []
   },
   {
+   "sym": "SOL-USD",
+   "price": 56.31,
+   "chg_pct": 3.98,
+   "rsi_1h": 46.9,
+   "rsi_1h_prev": 48.8,
+   "rsi_1d": 34.0,
+   "vol_x": 0.87,
+   "range_x": 1.19,
+   "support": 53.3275,
+   "resistance": 63.2027,
+   "dist_sup_pct": 5.59,
+   "dist_res_pct": 12.24,
+   "prev_dist_sup_pct": 5.99,
+   "prev_dist_res_pct": 11.82,
+   "ma_1h": {
+    "now": "+",
+    "prev": "+",
+    "changed": false
+   },
+   "ma_1d": {
+    "now": "--",
+    "prev": "--",
+    "changed": false
+   },
+   "struct_break": {
+    "level": 56.51,
+    "bars_ago": 0
+   },
+   "stale_hours": 0.0,
+   "last_bar_utc": "2026-12-17T23:30:37+00:00",
+   "signals": [
+    "跌破結構低點 56.51"
+   ]
+  },
+  {
    "sym": "^GSPC",
-   "price": 7172.6,
-   "chg_pct": 2.85,
-   "rsi_1h": 66.8,
-   "rsi_1h_prev": 66.8,
-   "rsi_1d": 46.6,
-   "vol_x": 0.12,
-   "range_x": 0.2,
+   "price": 7196.6,
+   "chg_pct": 3.19,
+   "rsi_1h": 68.7,
+   "rsi_1h_prev": 69.0,
+   "rsi_1d": 47.6,
+   "vol_x": 1.57,
+   "range_x": 0.57,
    "support": 6882.6602,
    "resistance": 7427.3599,
-   "dist_sup_pct": 4.21,
-   "dist_res_pct": 3.55,
-   "prev_dist_sup_pct": 4.22,
-   "prev_dist_res_pct": 3.55,
+   "dist_sup_pct": 4.56,
+   "dist_res_pct": 3.21,
+   "prev_dist_sup_pct": 4.58,
+   "prev_dist_res_pct": 3.19,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -507,29 +471,29 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:39+00:00",
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
    "signals": []
   },
   {
    "sym": "^NDX",
-   "price": 27276.697,
-   "chg_pct": 3.9,
-   "rsi_1h": 69.8,
-   "rsi_1h_prev": 69.8,
-   "rsi_1d": 52.3,
-   "vol_x": 0.16,
-   "range_x": 0.23,
+   "price": 27406.295,
+   "chg_pct": 4.39,
+   "rsi_1h": 71.5,
+   "rsi_1h_prev": 71.7,
+   "rsi_1d": 53.2,
+   "vol_x": 1.14,
+   "range_x": 0.58,
    "support": 27176.0293,
    "resistance": 27747.0801,
-   "dist_sup_pct": 0.37,
-   "dist_res_pct": 1.72,
-   "prev_dist_sup_pct": 0.37,
-   "prev_dist_res_pct": 1.73,
+   "dist_sup_pct": 0.85,
+   "dist_res_pct": 1.24,
+   "prev_dist_sup_pct": 0.87,
+   "prev_dist_res_pct": 1.23,
    "ma_1h": {
     "now": "+",
-    "prev": "-",
-    "changed": true
+    "prev": "+",
+    "changed": false
    },
    "ma_1d": {
     "now": "--",
@@ -537,11 +501,9 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-17T19:39:39+00:00",
-   "signals": [
-    "1h 均線排列轉變 -→+"
-   ]
+   "stale_hours": 2.5,
+   "last_bar_utc": "2026-12-17T21:00:00+00:00",
+   "signals": []
   }
  ]
 }
