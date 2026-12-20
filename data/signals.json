@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-20T17:10:13.738903+00:00",
+ "generated_at_utc": "2026-12-20T21:26:12.108464+00:00",
  "watchlist_count": 17,
  "alert_count": 0,
  "alerts": {},
@@ -30,7 +30,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -60,7 +60,7 @@
     "changed": true
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -90,7 +90,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -120,7 +120,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -150,7 +150,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -180,7 +180,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -210,7 +210,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -240,7 +240,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -270,7 +270,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -280,11 +280,11 @@
   },
   {
    "sym": "SGDHKD=X",
-   "price": 6.0129,
+   "price": 6.013,
    "chg_pct": -0.11,
    "rsi_1h": 43.9,
    "rsi_1h_prev": 43.6,
-   "rsi_1d": 30.1,
+   "rsi_1d": 30.2,
    "vol_x": null,
    "range_x": 0.05,
    "support": 6.0031,
@@ -304,7 +304,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 42.2,
+   "stale_hours": 46.4,
    "last_bar_utc": "2026-12-18T23:00:00+00:00",
    "signals": []
   },
@@ -334,25 +334,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 42.2,
+   "stale_hours": 46.4,
    "last_bar_utc": "2026-12-18T23:00:00+00:00",
    "signals": []
   },
   {
    "sym": "BTC-USD",
-   "price": 46772.69,
-   "chg_pct": -0.58,
-   "rsi_1h": 53.2,
-   "rsi_1h_prev": 53.1,
-   "rsi_1d": 37.3,
-   "vol_x": 0.15,
-   "range_x": 0.35,
+   "price": 46613.22,
+   "chg_pct": -0.92,
+   "rsi_1h": 49.7,
+   "rsi_1h_prev": 49.8,
+   "rsi_1d": 37.0,
+   "vol_x": 1.63,
+   "range_x": 0.41,
    "support": 42477.9258,
    "resistance": 51023.4492,
-   "dist_sup_pct": 10.11,
-   "dist_res_pct": 9.09,
-   "prev_dist_sup_pct": 10.1,
-   "prev_dist_res_pct": 9.1,
+   "dist_sup_pct": 9.74,
+   "dist_res_pct": 9.46,
+   "prev_dist_sup_pct": 9.75,
+   "prev_dist_res_pct": 9.45,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -365,27 +365,27 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-20T17:10:04+00:00",
+   "last_bar_utc": "2026-12-20T21:26:01+00:00",
    "signals": []
   },
   {
    "sym": "ETH-USD",
-   "price": 1545.48,
-   "chg_pct": -1.14,
-   "rsi_1h": 49.9,
-   "rsi_1h_prev": 49.6,
-   "rsi_1d": 49.1,
-   "vol_x": 0.06,
-   "range_x": 0.32,
+   "price": 1547.72,
+   "chg_pct": -1.0,
+   "rsi_1h": 50.6,
+   "rsi_1h_prev": 50.7,
+   "rsi_1d": 49.2,
+   "vol_x": 1.51,
+   "range_x": 0.39,
    "support": 1538.6019,
    "resistance": 1722.6073,
-   "dist_sup_pct": 0.45,
-   "dist_res_pct": 11.46,
-   "prev_dist_sup_pct": 0.42,
-   "prev_dist_res_pct": 11.49,
+   "dist_sup_pct": 0.59,
+   "dist_res_pct": 11.3,
+   "prev_dist_sup_pct": 0.6,
+   "prev_dist_res_pct": 11.29,
    "ma_1h": {
-    "now": "+",
-    "prev": "+",
+    "now": "-",
+    "prev": "-",
     "changed": false
    },
    "ma_1d": {
@@ -395,24 +395,24 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-20T17:10:01+00:00",
+   "last_bar_utc": "2026-12-20T21:26:00+00:00",
    "signals": []
   },
   {
    "sym": "SOL-USD",
-   "price": 60.2,
-   "chg_pct": -0.14,
-   "rsi_1h": 55.2,
-   "rsi_1h_prev": 55.2,
-   "rsi_1d": 43.7,
-   "vol_x": 0.29,
-   "range_x": 0.39,
+   "price": 60.04,
+   "chg_pct": -0.4,
+   "rsi_1h": 52.2,
+   "rsi_1h_prev": 52.2,
+   "rsi_1d": 43.4,
+   "vol_x": 0.0,
+   "range_x": 0.41,
    "support": 53.3275,
    "resistance": 63.2027,
-   "dist_sup_pct": 12.89,
-   "dist_res_pct": 4.99,
-   "prev_dist_sup_pct": 12.89,
-   "prev_dist_res_pct": 4.99,
+   "dist_sup_pct": 12.59,
+   "dist_res_pct": 5.27,
+   "prev_dist_sup_pct": 12.59,
+   "prev_dist_res_pct": 5.27,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -425,7 +425,7 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-20T17:10:03+00:00",
+   "last_bar_utc": "2026-12-20T21:26:04+00:00",
    "signals": []
   },
   {
@@ -454,7 +454,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   },
@@ -484,7 +484,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 44.2,
+   "stale_hours": 48.4,
    "last_bar_utc": "2026-12-18T21:00:00+00:00",
    "signals": []
   }
