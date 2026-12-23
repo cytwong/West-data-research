@@ -1,37 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T21:23:06.739966+00:00",
+ "generated_at_utc": "2026-12-23T02:06:16.139097+00:00",
  "watchlist_count": 17,
- "alert_count": 7,
- "alerts": {
-  "RKLB": [
-   "日線均線排列轉變 --→+-",
-   "⚡異常活動 (日內 -7.98%)"
-  ],
-  "ASTS": [
-   "⚡異常活動 (日內 -8.25%)"
-  ],
-  "GOOG": [
-   "成交量異常放大 4.27x"
-  ],
-  "MRVL": [
-   "⚡異常活動 (日內 -7.64%)"
-  ],
-  "BTC-USD": [
-   "成交量異常放大 6.2x"
-  ],
-  "ETH-USD": [
-   "成交量異常放大 4.14x"
-  ]
- },
+ "alert_count": 0,
+ "alerts": {},
  "symbols": [
   {
    "sym": "NVDA",
    "price": 134.93,
-   "chg_pct": -4.6,
+   "chg_pct": -4.45,
    "rsi_1h": 46.4,
    "rsi_1h_prev": 46.4,
-   "rsi_1d": 42.5,
-   "vol_x": 0.31,
+   "rsi_1d": 46.2,
+   "vol_x": 0.36,
    "range_x": 0.3,
    "support": 124.5,
    "resistance": 159.98,
@@ -50,18 +30,18 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
    "signals": []
   },
   {
    "sym": "TSLA",
    "price": 392.16,
-   "chg_pct": 0.16,
+   "chg_pct": -0.3,
    "rsi_1h": 61.2,
    "rsi_1h_prev": 61.7,
-   "rsi_1d": 54.8,
-   "vol_x": 0.29,
+   "rsi_1d": 54.6,
+   "vol_x": 0.32,
    "range_x": 0.28,
    "support": 380.15,
    "resistance": 404.4,
@@ -80,17 +60,17 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
    "signals": []
   },
   {
    "sym": "RKLB",
    "price": 56.24,
-   "chg_pct": -7.98,
+   "chg_pct": -6.16,
    "rsi_1h": 41.1,
    "rsi_1h_prev": 41.1,
-   "rsi_1d": 49.5,
+   "rsi_1d": 57.5,
    "vol_x": 0.78,
    "range_x": 0.38,
    "support": 52.911,
@@ -105,25 +85,22 @@
     "changed": false
    },
    "ma_1d": {
-    "now": "+-",
+    "now": "--",
     "prev": "--",
-    "changed": true
+    "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
-   "signals": [
-    "日線均線排列轉變 --→+-",
-    "⚡異常活動 (日內 -7.98%)"
-   ]
+   "signals": []
   },
   {
    "sym": "ASTS",
    "price": 30.12,
-   "chg_pct": -8.25,
+   "chg_pct": 7.11,
    "rsi_1h": 55.9,
    "rsi_1h_prev": 56.0,
-   "rsi_1d": 52.5,
+   "rsi_1d": 58.8,
    "vol_x": 0.52,
    "range_x": 0.36,
    "support": 27.58,
@@ -143,19 +120,17 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
-   "signals": [
-    "⚡異常活動 (日內 -8.25%)"
-   ]
+   "signals": []
   },
   {
    "sym": "GOOG",
    "price": 286.02,
-   "chg_pct": 0.05,
+   "chg_pct": 2.66,
    "rsi_1h": 65.3,
    "rsi_1h_prev": 65.3,
-   "rsi_1d": 53.9,
+   "rsi_1d": 53.8,
    "vol_x": 4.27,
    "range_x": 0.33,
    "support": 272.0,
@@ -175,20 +150,18 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
-   "signals": [
-    "成交量異常放大 4.27x"
-   ]
+   "signals": []
   },
   {
    "sym": "ANET",
    "price": 226.3,
-   "chg_pct": -1.89,
+   "chg_pct": 0.04,
    "rsi_1h": 60.7,
    "rsi_1h_prev": 60.9,
-   "rsi_1d": 66.4,
-   "vol_x": 0.79,
+   "rsi_1d": 69.7,
+   "vol_x": 0.96,
    "range_x": 0.85,
    "support": 200.771,
    "resistance": null,
@@ -207,18 +180,18 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
    "signals": []
   },
   {
    "sym": "MRVL",
    "price": 161.53,
-   "chg_pct": -7.64,
+   "chg_pct": -7.8,
    "rsi_1h": 43.2,
    "rsi_1h_prev": 43.1,
-   "rsi_1d": 50.1,
-   "vol_x": 0.92,
+   "rsi_1d": 57.6,
+   "vol_x": 0.96,
    "range_x": 0.65,
    "support": 142.34,
    "resistance": 165.76,
@@ -237,19 +210,17 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
-   "signals": [
-    "⚡異常活動 (日內 -7.64%)"
-   ]
+   "signals": []
   },
   {
    "sym": "TXN",
    "price": 291.86,
-   "chg_pct": -2.4,
+   "chg_pct": -2.68,
    "rsi_1h": 54.7,
    "rsi_1h_prev": 55.0,
-   "rsi_1d": 53.1,
+   "rsi_1d": 56.2,
    "vol_x": 1.59,
    "range_x": 0.97,
    "support": 289.93,
@@ -269,17 +240,17 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
    "signals": []
   },
   {
    "sym": "TEM",
    "price": 68.27,
-   "chg_pct": -4.14,
+   "chg_pct": 0.83,
    "rsi_1h": 54.1,
    "rsi_1h_prev": 54.0,
-   "rsi_1d": 57.0,
+   "rsi_1d": 61.8,
    "vol_x": 0.8,
    "range_x": 0.34,
    "support": 65.07,
@@ -299,7 +270,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
    "signals": []
   },
@@ -309,19 +280,19 @@
   },
   {
    "sym": "SGDHKD=X",
-   "price": 6.0206,
-   "chg_pct": 0.07,
-   "rsi_1h": 53.1,
-   "rsi_1h_prev": 53.1,
-   "rsi_1d": 33.7,
+   "price": 6.0209,
+   "chg_pct": 0.02,
+   "rsi_1h": 53.6,
+   "rsi_1h_prev": 56.0,
+   "rsi_1d": 33.9,
    "vol_x": null,
    "range_x": 0.0,
    "support": 6.0031,
    "resistance": 6.0616,
-   "dist_sup_pct": 0.29,
+   "dist_sup_pct": 0.3,
    "dist_res_pct": 0.68,
-   "prev_dist_sup_pct": 0.29,
-   "prev_dist_res_pct": 0.68,
+   "prev_dist_sup_pct": 0.31,
+   "prev_dist_res_pct": 0.67,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -333,25 +304,25 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.1,
-   "last_bar_utc": "2026-12-22T21:18:11+00:00",
+   "stale_hours": 0.0,
+   "last_bar_utc": "2026-12-23T02:03:12+00:00",
    "signals": []
   },
   {
    "sym": "SGDUSD=X",
-   "price": 0.7688,
-   "chg_pct": 0.1,
-   "rsi_1h": 51.8,
-   "rsi_1h_prev": 52.7,
-   "rsi_1d": 36.0,
+   "price": 0.7686,
+   "chg_pct": -0.03,
+   "rsi_1h": 48.0,
+   "rsi_1h_prev": 48.0,
+   "rsi_1d": 35.8,
    "vol_x": null,
    "range_x": 0.0,
    "support": 0.7664,
    "resistance": 0.7745,
-   "dist_sup_pct": 0.31,
-   "dist_res_pct": 0.75,
-   "prev_dist_sup_pct": 0.32,
-   "prev_dist_res_pct": 0.74,
+   "dist_sup_pct": 0.29,
+   "dist_res_pct": 0.77,
+   "prev_dist_sup_pct": 0.29,
+   "prev_dist_res_pct": 0.77,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -364,24 +335,24 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-22T21:22:56+00:00",
+   "last_bar_utc": "2026-12-23T02:06:08+00:00",
    "signals": []
   },
   {
    "sym": "BTC-USD",
-   "price": 47624.81,
-   "chg_pct": 5.87,
-   "rsi_1h": 73.7,
-   "rsi_1h_prev": 72.4,
-   "rsi_1d": 42.4,
-   "vol_x": 6.2,
-   "range_x": 1.42,
+   "price": 46670.51,
+   "chg_pct": 3.75,
+   "rsi_1h": 58.8,
+   "rsi_1h_prev": 59.3,
+   "rsi_1d": 39.6,
+   "vol_x": 0.01,
+   "range_x": 0.97,
    "support": 42477.9258,
    "resistance": 51023.4492,
-   "dist_sup_pct": 12.12,
-   "dist_res_pct": 7.14,
-   "prev_dist_sup_pct": 11.62,
-   "prev_dist_res_pct": 7.61,
+   "dist_sup_pct": 9.87,
+   "dist_res_pct": 9.33,
+   "prev_dist_sup_pct": 9.95,
+   "prev_dist_res_pct": 9.24,
    "ma_1h": {
     "now": "+",
     "prev": "+",
@@ -394,26 +365,24 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-22T21:22:55+00:00",
-   "signals": [
-    "成交量異常放大 6.2x"
-   ]
+   "last_bar_utc": "2026-12-23T02:06:05+00:00",
+   "signals": []
   },
   {
    "sym": "ETH-USD",
-   "price": 1535.53,
-   "chg_pct": 3.36,
-   "rsi_1h": 68.2,
-   "rsi_1h_prev": 67.0,
-   "rsi_1d": 48.8,
-   "vol_x": 4.14,
-   "range_x": 0.82,
+   "price": 1501.96,
+   "chg_pct": 1.1,
+   "rsi_1h": 53.8,
+   "rsi_1h_prev": 54.8,
+   "rsi_1d": 45.9,
+   "vol_x": 0.34,
+   "range_x": 1.14,
    "support": 1303.34,
    "resistance": 1539.8951,
-   "dist_sup_pct": 17.82,
-   "dist_res_pct": 0.28,
-   "prev_dist_sup_pct": 17.41,
-   "prev_dist_res_pct": 0.63,
+   "dist_sup_pct": 15.24,
+   "dist_res_pct": 2.53,
+   "prev_dist_sup_pct": 15.43,
+   "prev_dist_res_pct": 2.35,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -426,26 +395,24 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-22T21:22:58+00:00",
-   "signals": [
-    "成交量異常放大 4.14x"
-   ]
+   "last_bar_utc": "2026-12-23T02:06:08+00:00",
+   "signals": []
   },
   {
    "sym": "SOL-USD",
-   "price": 60.43,
-   "chg_pct": 4.18,
-   "rsi_1h": 71.5,
-   "rsi_1h_prev": 70.3,
-   "rsi_1d": 45.7,
-   "vol_x": 2.38,
-   "range_x": 1.03,
+   "price": 58.09,
+   "chg_pct": 0.14,
+   "rsi_1h": 49.9,
+   "rsi_1h_prev": 50.2,
+   "rsi_1d": 40.2,
+   "vol_x": 0.0,
+   "range_x": 0.95,
    "support": 53.3275,
    "resistance": 63.2027,
-   "dist_sup_pct": 13.32,
-   "dist_res_pct": 4.59,
-   "prev_dist_sup_pct": 12.89,
-   "prev_dist_res_pct": 4.99,
+   "dist_sup_pct": 8.93,
+   "dist_res_pct": 8.8,
+   "prev_dist_sup_pct": 9.01,
+   "prev_dist_res_pct": 8.73,
    "ma_1h": {
     "now": "-",
     "prev": "-",
@@ -458,7 +425,7 @@
    },
    "struct_break": null,
    "stale_hours": 0.0,
-   "last_bar_utc": "2026-12-22T21:22:59+00:00",
+   "last_bar_utc": "2026-12-23T02:06:06+00:00",
    "signals": []
   },
   {
@@ -468,7 +435,7 @@
    "rsi_1h": 63.5,
    "rsi_1h_prev": 63.1,
    "rsi_1d": 52.4,
-   "vol_x": 1.39,
+   "vol_x": 1.18,
    "range_x": 0.59,
    "support": 7313.9199,
    "resistance": 7427.3599,
@@ -487,7 +454,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
    "signals": []
   },
@@ -517,7 +484,7 @@
     "changed": false
    },
    "struct_break": null,
-   "stale_hours": 0.4,
+   "stale_hours": 5.1,
    "last_bar_utc": "2026-12-22T21:00:00+00:00",
    "signals": []
   }
